@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO básico para que Google y WhatsApp muestren bien el link -->
+  <title>Agustín Basualdo | Diseño Web Freelance & UI/UX</title>
+  <meta
+    name="description"
+    content="Diseño y desarrollo de páginas web a medida para negocios, instituciones y proyectos creativos. Estudiante de Diseño Multimedial (UNLP) en Quilmes, Buenos Aires."
+  />
+
+  <!-- Tipografías: Plus Jakarta Sans (legible y moderna) + JetBrains Mono (detalles técnicos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tu hoja de estilos -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= BARRA DE NAVEGACIÓN FIJA ================= -->
+  <header class="navbar" id="navbar">
+    <!-- Barra naranja finita arriba que avanza mientras hacés scroll (la controla JS) -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <div class="container nav-inner">
+      <!-- Marca / logo textual -->
+      <a href="#inicio" class="logo" aria-label="Inicio - Agustín Basualdo">
+        <span class="logo-bracket">&lt;/&gt;</span>
+        <span>Agustín<strong>Basualdo</strong></span>
+      </a>
+
+      <!-- Botón hamburguesa (solo visible en celular) -->
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Links de navegación hacia cada sección de la misma página -->
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+        <a href="#habilidades" class="nav-link">Herramientas</a>
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <a
+          href="https://wa.me/5491168992453?text=Hola%20Agust%C3%ADn%2C%20te%20contacto%20desde%20tu%20portfolio%20para%20consultar%20por%20una%20p%C3%A1gina%20web."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm nav-cta"
+        >
+          Hablemos
+          <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= SECCIÓN HERO (PORTADA) ================= -->
+    <section class="hero" id="inicio">
+      <!-- Resplandor naranja suave de fondo (decorativo) -->
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Columna izquierda: texto, botones y etiquetas de tecnologías web -->
+        <div class="hero-content reveal">
+          <span class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Disponible para proyectos freelance
+          </span>
+
+          <h1 class="hero-title">
+            Hola, soy <span class="text-accent">Agustín Basualdo</span>.<br />
+            Creo webs para <span class="typed-wrap"><span id="typedWord">negocios locales</span><span class="cursor" aria-hidden="true">|</span></span>
+          </h1>
+
+          <p class="hero-role">
+            Estudiante de Diseño Multimedial · Desarrollo Front-end &amp; Diseño UI/UX
+          </p>
+
+          <p class="hero-description">
+            Diseño y programo sitios web rápidos, adaptados a celular y pensados para que tus clientes entiendan qué ofrecés y te escriban sin vueltas.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">
+              Ver proyectos
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://wa.me/5491168992453?text=Hola%20Agust%C3%ADn%2C%20quiero%20pedir%20presupuesto%20para%20una%20p%C3%A1gina%20web."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              Pedir presupuesto por WhatsApp
+            </a>
+          </div>
+
+          <!-- Fila enfocada 100% en herramientas de diseño y desarrollo web -->
+          <div class="hero-tech">
+            <p class="tech-label">Trabajo con</p>
+            <div class="tech-badges">
+              <span class="tech-pill">HTML5</span>
+              <span class="tech-pill">CSS3</span>
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">Bootstrap</span>
+              <span class="tech-pill">Figma</span>
+              <span class="tech-pill">VS Code</span>
+              <span class="tech-pill">GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha: tu foto limpia -->
+        <div class="hero-visual reveal">
+          <div class="hero-photo-frame">
+            <!-- Reemplazá assets/perfil.jpg con tu foto -->
+            <img
+              src="assets/perfil.jpg"
+              alt="Retrato de Agustín Basualdo"
+              data-placeholder="assets/perfil.jpg"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN SERVICIOS (FREELANCE) ================= -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Servicios</p>
+          <h2 class="section-title">En qué te puedo ayudar</h2>
+          <p class="section-subtitle">
+            Soluciones concretas para que tu marca, emprendimiento o institución tenga presencia real en internet.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M3 10h18" />
+              </svg>
+            </div>
+            <h3>Landing Pages para negocios</h3>
+            <p>
+              Páginas claras y pensadas para convertir visitas en consultas: catálogo de servicios o precios, mapa, preguntas frecuentes y botón directo a WhatsApp.
+            </p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19h16M6 15l4-4 3 3 5-6" />
+                <circle cx="18" cy="8" r="1.5" />
+              </svg>
+            </div>
+            <h3>Webs institucionales y portfolios</h3>
+            <p>
+              Sitios a medida para escuelas, estudios y proyectos creativos. Adaptados a celular, buena jerarquía visual y publicación online lista para compartir.
+            </p>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3>Diseño UI/UX y maquetado front-end</h3>
+            <p>
+              Armado de propuestas visuales en Figma y traslado de diseños ya definidos a código HTML, CSS y JavaScript limpio, listo para subir a internet.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN SOBRE MÍ + MÉTRICAS REALES ================= -->
+    <section class="section section-alt" id="sobre-mi">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <p class="section-kicker">Sobre mí</p>
+          <h2 class="section-title">Combino criterio visual con código funcional</h2>
+          <p>
+            Soy Agustín, vivo en Quilmes (Buenos Aires) y curso la Licenciatura en Diseño Multimedial en la Universidad Nacional de La Plata (UNLP). Ya desarrollé sitios y prototipos web para negocios locales, instituciones educativas y proyectos artísticos.
+          </p>
+          <p>
+            Me gusta que cada página se sienta clara, dinámica y hecha a medida — evitando plantillas genéricas. Trabajo de forma ordenada, cuidando tanto cómo se ve en celular como que el cliente pueda actualizar su info y comunicarse directo conmigo.
+          </p>
+
+          <div class="about-actions">
+            <a href="#contacto" class="btn btn-primary btn-sm">
+              Consultar disponibilidad
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Solo las dos métricas clave -->
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <span class="stat-number">25/38</span>
+            <span class="stat-label">Materias aprobadas (UNLP)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">2024</span>
+            <span class="stat-label">Inicio en Diseño Multimedial</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN HABILIDADES ================= -->
+    <section class="section" id="habilidades">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Herramientas</p>
+          <h2 class="section-title">Stack y disciplinas</h2>
+          <p class="section-subtitle">
+            Organizado por área según mi nivel actual de manejo.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-group reveal">
+            <h3>Desarrollo Web</h3>
+            <ul class="skill-list">
+              <li><span>HTML5 semántico</span><span class="level-tag level-strong">Sólido</span></li>
+              <li><span>CSS3 / Responsive</span><span class="level-tag level-strong">Sólido</span></li>
+              <li><span>Bootstrap</span><span class="level-tag level-mid">Intermedio</span></li>
+              <li><span>JavaScript (DOM, eventos)</span><span class="level-tag level-mid">Intermedio</span></li>
+            </ul>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Diseño UI/UX</h3>
+            <ul class="skill-list">
+              <li><span>Figma</span><span class="level-tag level-strong">Sólido</span></li>
+              <li><span>Canva</span><span class="level-tag level-strong">Sólido</span></li>
+            </ul>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Interactivos &amp; Scripting</h3>
+            <ul class="skill-list">
+              <li><span>TouchDesigner</span><span class="level-tag level-mid">Intermedio</span></li>
+              <li><span>Python (scripts por CMD)</span><span class="level-tag level-basic">Conocimiento base</span></li>
+            </ul>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Entorno &amp; Flujo</h3>
+            <ul class="skill-list">
+              <li><span>Visual Studio Code</span><span class="level-tag level-strong">Sólido</span></li>
+              <li><span>GitHub / GitHub Pages</span><span class="level-tag level-strong">Sólido</span></li>
+              <li><span>Google Workspace</span><span class="level-tag level-strong">Sólido</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN PROYECTOS (WEBS + EXTRA INTERACTIVO) ================= -->
+    <section class="section section-alt" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Trabajos seleccionados</p>
+          <h2 class="section-title">Páginas web</h2>
+          <p class="section-subtitle">
+            Hacé clic en cualquier proyecto para ver detalles, mi rol exacto y el enlace a la web en vivo.
+          </p>
+        </div>
+
+        <!-- Filtros enfocados solo en proyectos web -->
+        <div class="filter-bar reveal" role="group" aria-label="Filtrar proyectos web">
+          <button type="button" class="filter-btn active" data-filter="todos">Todos</button>
+          <button type="button" class="filter-btn" data-filter="diseno-codigo">Diseño + Código</button>
+          <button type="button" class="filter-btn" data-filter="frontend">Solo Front-end</button>
+        </div>
+
+        <!-- Acá JavaScript inserta las 4 webs en una grilla simétrica 2x2 -->
+        <div class="projects-grid" id="projectsGrid"></div>
+
+        <!-- Bloque separado para no mezclar obras artísticas con webs de clientes.
+             Si alguna vez querés sacarlo del portfolio, borrá este div y el objeto "pandora" en main.js. -->
+        <div class="extras-block reveal">
+          <div class="extras-header">
+            <p class="section-kicker">Otros proyectos · Sistemas interactivos</p>
+            <h3 class="extras-title">Más allá de la web</h3>
+            <p class="extras-subtitle">
+              Además de sitios web, en la carrera de Diseño Multimedial programo instalaciones interactivas con TouchDesigner y Python.
+            </p>
+          </div>
+          <!-- Acá JavaScript inserta la tarjeta destacada de Las Memorias de Pandora -->
+          <div id="extrasGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN FORMACIÓN ================= -->
+    <section class="section" id="formacion">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">Formación</p>
+          <h2 class="section-title">Recorrido académico</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <span class="timeline-date">Marzo 2024 — Actualidad</span>
+            <h3>Licenciatura en Diseño Multimedial</h3>
+            <p class="timeline-place">Universidad Nacional de La Plata (UNLP) · Facultad de Artes</p>
+            <p class="timeline-detail">25 materias aprobadas de 38. Proyectos integrando diseño visual, programación web y sistemas interactivos.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">2018 — 2023</span>
+            <h3>Bachiller en Ciencias Naturales</h3>
+            <p class="timeline-place">Escuela María Ward · Berazategui</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN CONTACTO ================= -->
+    <section class="section section-alt contact-section" id="contacto">
+      <div class="container contact-grid reveal">
+        <div class="contact-cta">
+          <p class="section-kicker">Contacto</p>
+          <h2 class="section-title">¿Tenés una idea o necesitás una web?</h2>
+          <p class="section-subtitle">
+            Contame qué hace tu negocio o proyecto y te armo una propuesta clara con tiempos y presupuesto.
+          </p>
+          <div class="contact-buttons">
+            <a
+              href="https://wa.me/5491168992453?text=Hola%20Agust%C3%ADn%2C%20te%20escribo%20desde%20tu%20portfolio%20para%20consultar%20por%20una%20p%C3%A1gina%20web."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Escribir por WhatsApp
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="mailto:agustinbasualdo2005@gmail.com" class="btn btn-outline">
+              Enviar correo
+            </a>
+          </div>
+        </div>
+
+        <div class="card contact-info">
+          <div class="contact-row">
+            <span class="contact-label">Email directo</span>
+            <div class="email-copy-box">
+              <span class="contact-value" id="emailText">agustinbasualdo2005@gmail.com</span>
+              <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copiar correo electrónico">
+                Copiar
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-label">WhatsApp</span>
+            <a
+              href="https://wa.me/5491168992453"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-value contact-link"
+            >
+              +54 9 11 6899-2453
+            </a>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-label">Ubicación</span>
+            <span class="contact-value">Quilmes, Buenos Aires · Trabajo remoto</span>
+          </div>
+
+          <div class="contact-socials">
+            <a
+              href="https://github.com/agustinbasu"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> Agustín Basualdo · Diseño y Desarrollo Web</p>
+      <a href="#inicio" class="footer-top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL DE DETALLE DE PROYECTO ================= -->
+  <div
+    class="modal-backdrop"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Cerrar ventana">
+        ✕
+      </button>
+
+      <!-- Acá JS carga la captura principal, galería o video de YouTube -->
+      <div class="modal-media" id="modalMedia"></div>
+
+      <div class="modal-content">
+        <span class="modal-category" id="modalCategory"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-role"><strong>Mi rol:</strong> <span id="modalRole"></span></p>
+        <p class="modal-description" id="modalDescription"></p>
+
+        <ul class="modal-highlights" id="modalHighlights"></ul>
+        <div class="modal-tags" id="modalTags"></div>
+        <div class="modal-links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aviso flotante (toast) cuando se copia el email -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Tu JavaScript (siempre al final del body) -->
+  <script src="script.js"></script>
+</body>
+</html>
